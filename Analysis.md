@@ -23,7 +23,7 @@ Needs:
 * Clear and detailed reports on student performance.
 
 
-* Students:
+Students:
 
 Description: While not direct users of the system, Object Oriented Programming Students benefit from receiving clear and detailed feedback on their Assignment 1 submissions.
 Needs:
