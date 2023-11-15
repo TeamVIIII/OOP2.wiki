@@ -12,12 +12,12 @@ This team consists off the following members:-
 * Nickell Lewis- 816025631
 * Kiran Ramsingh- 816032124
 
-Project Scope :- 
+## Project Scope :- 
 
 We are required to write a program which accepts a zipped file containing zero or more student submissions as zipped files. The program must then extract and process the Java files contained within the student submission, by evaluating whether or not the required features of the Java classes are there based on the specification of the student assignment. The program then generates a report of all the test cases that the student’s java classes passed or failed, as well as a section which provides helpful corrective feedback for the test cases that did fail, which will be added to the same location as the student submission files. The program then generates an overall score for the submission by using an assignment rubric and generates a breakdown of the marks received per test for each class.
 
 
-Boundaries for the Project:-  
+## Boundaries for the Project:-  
 
 * The project must be implemented in Java
 * A Test Suite to test the system performance must be included
