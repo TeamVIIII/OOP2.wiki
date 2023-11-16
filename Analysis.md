@@ -15,7 +15,7 @@ Actor(s):
 
 * Grader
 
-
+The use case begins when the grading system receives a path to a zipped file containing multiple student submissions from the grader. The system unzips the file and accesses the first submission. It creates a submission report and executes tests on the respective class, noting passed and failed tests. As each submission is tested, the results are accumulated into the submission report. Once all tests for a submission are complete, the system generates a PDF report displaying the results. This process continues for each submission in the provided zipped file.
 
 
 ## Target students
