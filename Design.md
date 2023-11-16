@@ -1,7 +1,11 @@
-#Design Patterns 
-##Facade
+# Design Patterns 
+## Facade
 -
-##Strategy
+## Strategy
 -
-##Template
+## Template
 -
+
+# SOLID
+
+# Class Diagram
