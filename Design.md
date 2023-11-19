@@ -33,9 +33,7 @@ The Template pattern (ReportGeneratorTemplate) ensures a consistent structure fo
 
 **1. Single Responsibility Principle (SRP):**
 
-AbstractReport and its subclasses: They handle different aspects of generating and managing reports based on test results, adhering to the principle of a single responsibility for each class.
-
-AutoGradeFacade: Manages different tasks related to grading, including unzipping submissions, compiling reports, and generating PDFs, maintaining a single responsibility for grading-related functionalities.
+All classes adhere to Single Responsibility Principle
 
 **2. Open/Closed Principle (OCP):**
 
@@ -54,5 +52,8 @@ Facade interface: It segregates grading functionalities into distinct methods, e
 **5. Dependency Inversion Principle (DIP):**
 
 Classes like AutoGradeFacade accept dependencies via constructor injection (e.g., OverallReport), adhering to DIP by relying on abstractions rather than concrete implementations.
+
+**6. Multiple Principles
+Template for PDF Generation: The PDF generation utilizes Liskov Substitution Principle (LSP) and Dependency Inversion Principle (DIP), indirectly aligning with Open/Closed Principle (OCP), LSP, and DIP. By conforming to one, it often aligns with others due to their interconnected nature in promoting extensibility, reusability, and flexibility.
 
 # Class Diagram
