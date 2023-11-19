@@ -3,8 +3,6 @@
 ##  Major Requirements
 * The Autograder must be able to accept a .zip file, containing student submissions, specifically for COMP2603: Object-Oriented Programming I's Assignment 1. 
 
-* The Autograder must accept a PDF file containing the mark scheme for the assignment. 
-
 * The Autograder must produce a PDF for each submission, detailing the grade obtained, failed test cases and recommended corrections to the code.
 
 ## Use Case
