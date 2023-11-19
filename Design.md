@@ -1,11 +1,31 @@
 # Design Patterns 
 ## Facade
--
-## Strategy
--
-## Template
--
+-The AutoGradeFacade class acts as a facade that provides a simplified interface to a more complex system of classes like UnzipUtility, GetUnzippedPaths, Copier, Compiler, and RunTest. It abstracts the complexity of interacting with these classes behind a single interface for grading 
+purposes.
 
+### Benefits- 
+
+### Simplifies Complex Operations: 
+The Facade (AutoGradeFacade) abstracts the complexity of processing submissions (getSubmissionFolders), evaluating Java files (getReport), generating reports (generatePDf), and managing state (delete, resetState, emptyGarbage). This simplification aids in managing various tasks associated with grading and reporting.
+
+### Unified Interface: 
+Provides a single entry point for all operations required by the project's essential features. It hides the complexities of interaction with multiple subsystems and presents a simpler interface for the user to interact with.
+
+## Strategy
+- The ReportGeneratorTemplate acts as a template class with various methods that are overridden in subclasses like PDFGenerator and FailedReportPDFGenerator. These subclasses implement different strategies for generating reports.
+
+### Benefits- 
+
+### Flexible Evaluation Strategies: 
+The use of the Strategy pattern (ReportGeneratorTemplate, PDFGenerator, FailedReportPDFGenerator) allows the system to generate different types of reports (PDFGenerator, FailedReportPDFGenerator). This flexibility supports the requirement of producing detailed reports, including passed and failed tests with corrective feedback. Different report types can be accommodated and generated dynamically based on requirements.
+
+## Template
+- The ReportGeneratorTemplate provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses (PDFGenerator and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
+
+### Benefits- 
+
+### Standardized Reporting Structure: 
+The Template pattern (ReportGeneratorTemplate) ensures a consistent structure for generating reports while allowing subclasses to override specific steps. This uniformity helps in creating neatly formatted reports with various sections (createTable, createFailedTable, addRecommendationsTable) as specified by the project requirements.
 # SOLID
 
 **1. Single Responsibility Principle (SRP):**
