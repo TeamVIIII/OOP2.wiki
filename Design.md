@@ -53,7 +53,8 @@ Facade interface: It segregates grading functionalities into distinct methods, e
 
 Classes like AutoGradeFacade accept dependencies via constructor injection (e.g., OverallReport), adhering to DIP by relying on abstractions rather than concrete implementations.
 
-**6. Multiple Principles
+6. Multiple Principles
+
 Template for PDF Generation: The PDF generation utilizes Liskov Substitution Principle (LSP) and Dependency Inversion Principle (DIP), indirectly aligning with Open/Closed Principle (OCP), LSP, and DIP. By conforming to one, it often aligns with others due to their interconnected nature in promoting extensibility, reusability, and flexibility.
 
 # Class Diagram
