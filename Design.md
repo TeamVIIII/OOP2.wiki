@@ -11,13 +11,16 @@ The Facade (AutoGradeFacade) abstracts the complexity of processing submissions 
 ### Unified Interface: 
 Provides a single entry point for all operations required by the project's essential features. It hides the complexities of interaction with multiple subsystems and presents a simpler interface for the user to interact with.
 
-## Strategy
-- The ReportGeneratorTemplate acts as a template class with various methods that are overridden in subclasses like PDFGenerator and FailedReportPDFGenerator. These subclasses implement different strategies for generating reports.
+## Composition
+- Utilized in the OverallReport class where it comprises multiple instances of Report implementations (PassengerReport, LuggageSlipReport, LuggageManifestReport, FlightReport).
 
 ### Benefits- 
 
-### Flexible Evaluation Strategies: 
-The use of the Strategy pattern (ReportGeneratorTemplate, PDFGenerator, FailedReportPDFGenerator) allows the system to generate different types of reports (PDFGenerator, FailedReportPDFGenerator). This flexibility supports the requirement of producing detailed reports, including passed and failed tests with corrective feedback. Different report types can be accommodated and generated dynamically based on requirements.
+### Flexible Composition: 
+Allows the OverallReport to aggregate and manage different types of reports uniformly, aiding in organizing and manipulating diverse reports generated from individual evaluations.
+
+### Simplified Management: 
+Provides a seamless way to manage and manipulate multiple Report instances, supporting various functionalities like aggregation and retrieval of test results across different types of reports.
 
 ## Template
 - The ReportGeneratorTemplate provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses (PDFGenerator and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
