@@ -41,6 +41,10 @@ AbstractReport and its subclasses: They are open for extension (by creating new 
 
 Facade interface: It defines methods for different grading functionalities, allowing for implementations that conform to these methods without modifying the interface itself.
 
+Compiler Class: Open for extension by adding more files for compilation but closed for modification in terms of the existing logic.
+
+PDFGenerator Class: Uses different methods for generating various sections of a PDF report, open for extension by adding new sections but closed for modification of the existing ones.
+
 **3. Liskov Substitution Principle (LSP):**
 
 AbstractReport and its subclasses: They follow the LSP by allowing instances of subclasses to be substituted for the base class Report without affecting the correctness of the program.
