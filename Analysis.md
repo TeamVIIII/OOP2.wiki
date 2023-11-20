@@ -7,6 +7,21 @@
 
 ## Use Case
 
+1. Use Case: Submission Processing
+
+Actor(s): 
+
+* Grader
+
+
+Precondition: A zipped file containing student submissions is available.
+
+Description:
+The grader initiates the submission processing by providing the zipped file to the system.
+The system's AutoGradeFacade operator accepts the zipped file and extracts the submissions.
+It processes the extracted Java files, evaluating them based on assignment specifications.
+The system generates an overall report for each student submission.
+
 Use Case: Grade OOP Assignment 1 Submissions 
 
 Actor(s):
