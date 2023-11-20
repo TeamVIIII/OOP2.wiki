@@ -22,6 +22,33 @@ The system's AutoGradeFacade operator accepts the zipped file and extracts the s
 It processes the extracted Java files, evaluating them based on assignment specifications.
 The system generates an overall report for each student submission.
 
+2. Use Case: Report Generation
+
+Actor(s): 
+
+* Grader
+
+
+Precondition: Submissions have been processed, and the system has produced individual evaluation reports.
+
+Description:
+The grader requests the generation of a PDF report for a specific student submission.
+The system's ReportGeneratorTemplate operator is invoked, initiating the report generation process.
+The operator creates a comprehensive report with detailed test results, including passed and failed tests, along with corrective feedback for failed tests.
+
+3. Use Case: Evaluation State Management
+
+Actor(s): 
+
+* Grader
+
+Precondition: The system has completed the evaluation of submissions.
+
+Description:
+The grader wishes to manage the system's state, clearing previous evaluations to prepare for new submissions.
+The grader utilizes the system's AutoGradeFacade operator to reset the system's state.
+The operator clears previous evaluation data and prepares the system for new submissions without affecting the core functionalities.
+
 Use Case: Grade OOP Assignment 1 Submissions 
 
 Actor(s):
