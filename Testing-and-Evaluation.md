@@ -37,36 +37,77 @@ Notes:
 
 ## PassengerTest
 Test Data:  
-passportNumber = "AB12345"  firstName = "John"  lastName = "Doe"  flightNo = "AA123"  cabinClass = 'F'  numLuggage = 3  
+passportNumber = "AB12345"   
+firstName = "John"    
+lastName = "Doe"    
+flightNo = "AA123"    
+cabinClass = 'F'   
+numLuggage = 3  
 
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testPassportNumber  | Field Type: String; Access Modifier: private; Static: False   | Content Cell  |
-| testFlightNo | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testFirstName | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testLastName | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testNumLuggage | Field Type: int; Access Modifier: private; Static: False | Content Cell  |
-| testCabinClass | Field Type: char; Access Modifier: private; Static: False | Content Cell  |
+| testPassportNumber  | Field Name: "passportNumber"; Field Type: String; Access Modifier: private; Static: False   | Content Cell  |
+| testFlightNo | Field Name: "flightNo"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testFirstName | Field Name: "firstName"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testLastName | Field Name: "lastName"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testNumLuggage | Field Name: "numLuggage"; Field Type: int; Access Modifier: private; Static: False | Content Cell  |
+| testCabinClass | Field Name: "cabinClass"; Field Type: char; Access Modifier: private; Static: False | Content Cell  |
 | testConstructor | -1 < numLuggage < 4; cabinClass = 'F' or 'B' or 'P' or 'E' | Content Cell  |
 | testToStringFormat | "PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  | Content Cell  |
 
 
 ## LuggageSlipTest
+Test Data:  
+Passenger: owner
+passportNumber: "AB12345"   
+firstName: "John"    
+lastName: "Doe"    
+flightNo: "AA123"    
+cabinClass: 'F'   
+numLuggage: 3
+
+
+LuggageSlip: slip1  
+owner: owner  
+luggageSlipID: 1  
+label: ""  
+
+LuggageSlip: slip2   
+owner: owner  
+luggageSlipID: 2  
+label: "105"  
+  
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testOwner  | Content Cell  | Content Cell  |
-| testLuggageSlipIDCounter  | Content Cell  | Content Cell  |
-| testLuggageSlipID | Content Cell  | Content Cell  |
-| testLabel  | Content Cell  | Content Cell  |
-| testNoLabelConstructor  | Content Cell  | Content Cell  |
-| testLabelConstructor  | Content Cell  | Content Cell  |
-| testHasOwner  | Content Cell  | Content Cell  |
+| testOwner  | Field Name: "owner"; Field Type: Passenger | Content Cell  |
+| testLuggageSlipIDCounter  | Field Name: "luggageSlipIDCounter"; Field Type: int; Static: True;   | Content Cell  |
+| testLuggageSlipID | Field Name: "luggageSlipID"; Field Type: int;  | Content Cell  |
+| testLabel  | Field Name: "label"; Field Type: String  | Content Cell  |
+| testNoLabelConstructor  | slip1.owner: owner; slip1.label: "" | Content Cell  |
+| testLabelConstructor  | slip2.owner: owner; slip2.label: "105" | Content Cell  |
+| testHasOwner  | slip1.owner: owner  | Content Cell  |
 
 
 ## LuggageManifestTest
+Test Data:  
+Passenger: 
+passportNumber: "AB12345"   
+firstName: "John"    
+lastName: "Doe"    
+flightNo: "AA123"    
+cabinClass: 'F'   
+numLuggage: 3  
+
+Flight: flight  
+flightNo:   
+destination: "Tobago"  
+origin: "Grenada"    
+flightDate: 1111-11-11 11:11:11 
+manifest:  
+
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testSlips  | Content Cell  | Content Cell  |
+| testSlips  | Field Type: "slips"; Field Type: ArrayList; Parameterized Type: LuggageSlip   | Content Cell  |
 | testConstructor | Content Cell  | Content Cell  |
 | testAddLuggage | Content Cell  | Content Cell  |
 | testGetExcessLuggageCost | Content Cell  | Content Cell  |
