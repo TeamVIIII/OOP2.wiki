@@ -62,3 +62,4 @@ Classes like AutoGradeFacade accept dependencies via constructor injection (e.g.
 Template for PDF Generation: The PDF generation utilizes Liskov Substitution Principle (LSP) and Dependency Inversion Principle (DIP), indirectly aligning with Open/Closed Principle (OCP), LSP, and DIP. By conforming to one, it often aligns with others due to their interconnected nature in promoting extensibility, reusability, and flexibility.
 
 # Class Diagram
+
