@@ -63,3 +63,4 @@ Template for PDF Generation: The PDF generation utilizes Liskov Substitution Pri
 
 # Class Diagram
 
+![Class Diagram](https://github.com/TeamVIIII/OOP2/assets/139178692/87bd5ada-2a6a-48cc-a24f-23b853f0bc15)
