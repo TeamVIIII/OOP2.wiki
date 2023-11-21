@@ -1,36 +1,35 @@
 # Test Cases
 ## Important Test Cases
 ### Test Case ID: 01
-Test Name:
-Objective:
-Precondition:
-Test Data:
-Steps:
-Expected Results:
-Actual Results:
-Pass/Fail Criteria:
-Notes:
+Test Name: 
+Objective: 
+Precondition: 
+Test Data: 
+Steps: 
+Expected Results: 
+Actual Results: 
+Pass/Fail Criteria: 
+Notes: 
 ### Test Case ID: 02
-Test Name:
-Objective:
-Precondition:
-Test Data:
-Steps:
-Expected Results:
-Actual Results:
-Pass/Fail Criteria:
-Notes:
+Test Name: 
+Objective: 
+Precondition: 
+Test Data: 
+Steps: 
+Expected Results: 
+Actual Results: 
+Pass/Fail Criteria: 
+Notes: 
 ### Test Case ID: 03
-Test Name:
-Objective:
-Precondition:
-Test Data:
-Steps:
-Expected Results:
-Actual Results:
-Pass/Fail Criteria:
-Notes:
-
+Test Name: 
+Objective: 
+Precondition: 
+Test Data: 
+Steps: 
+Expected Results: 
+Actual Results: 
+Pass/Fail Criteria: 
+Notes: 
 ## PassengerTest
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
