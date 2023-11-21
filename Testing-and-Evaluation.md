@@ -10,6 +10,8 @@ Expected Results:
 Actual Results:  
 Pass/Fail Criteria:  
 Notes:  
+
+
 ### Test Case ID: 02
 Test Name:    
 Objective:  
@@ -20,6 +22,7 @@ Expected Results:
 Actual Results:  
 Pass/Fail Criteria:  
 Notes:  
+
 ### Test Case ID: 03
 Test Name:  
 Objective:  
@@ -30,17 +33,23 @@ Expected Results:
 Actual Results:  
 Pass/Fail Criteria:  
 Notes:  
+
+
 ## PassengerTest
+Test Data:  
+passportNumber = "AB12345"  firstName = "John"  lastName = "Doe"  flightNo = "AA123"  cabinClass = 'F'  numLuggage = 3  
+
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testPassportNumber  | Content Cell  | Content Cell  |
-| testFlightNo | Content Cell  | Content Cell  |
-| testFirstName | Content Cell  | Content Cell  |
-| testLastName | Content Cell  | Content Cell  |
-| testNumLuggage | Content Cell  | Content Cell  |
-| testCabinClass | Content Cell  | Content Cell  |
-| testConstructor | Content Cell  | Content Cell  |
-| testToStringFormat | Content Cell  | Content Cell  |
+| testPassportNumber  | Field Type: String; Access Modifier: private; Static: False   | Content Cell  |
+| testFlightNo | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testFirstName | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testLastName | Field Type: String; Access Modifier: private; Static: False | Content Cell  |
+| testNumLuggage | Field Type: int; Access Modifier: private; Static: False | Content Cell  |
+| testCabinClass | Field Type: char; Access Modifier: private; Static: False | Content Cell  |
+| testConstructor | -1 < numLuggage < 4; cabinClass = 'F' or 'B' or 'P' or 'E' | Content Cell  |
+| testToStringFormat | "PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  | Content Cell  |
+
 
 ## LuggageSlipTest
 | TestName | Expected Result| Actual Result |
