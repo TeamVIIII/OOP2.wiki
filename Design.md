@@ -24,7 +24,7 @@ Allows the OverallReport to aggregate and manage different types of reports unif
 ### Simplified Management: 
 Provides a seamless way to manage and manipulate multiple Report instances, supporting various functionalities like aggregation and retrieval of test results across different types of reports.
 
-All Classes Listed above descriptions on methods/fields/constructors can be found at - autograder/src/main/doc/autograder/src/main/java/oop2_project
+All Classes Listed above descriptions on methods/fields/constructors can be found [here](https://github.com/TeamVIIII/OOP2/tree/main/autograder/src/main/doc/autograder/src/main/java/oop2_project)!
 
 ## Template
 - The ReportGeneratorTemplate provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses (PDFGenerator and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
@@ -34,7 +34,7 @@ All Classes Listed above descriptions on methods/fields/constructors can be foun
 ### Standardized Reporting Structure: 
 The Template pattern (ReportGeneratorTemplate) ensures a consistent structure for generating reports while allowing subclasses to override specific steps. This uniformity helps in creating neatly formatted reports with various sections (createTable, createFailedTable, addRecommendationsTable) as specified by the project requirements.
 
-All Classes Listed above descriptions on methods/fields/constructors can be found at - autograder/src/main/doc/autograder/src/main/java/oop2_project
+All Classes Listed above descriptions on methods/fields/constructors can be found [here](https://github.com/TeamVIIII/OOP2/tree/main/autograder/src/main/doc/autograder/src/main/java/oop2_project)!
 # SOLID
 
 **1. Single Responsibility Principle (SRP):**
