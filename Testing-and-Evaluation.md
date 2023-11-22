@@ -159,10 +159,10 @@ Same Passenger as previous
 ## testReports
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testPassengerReport | 16; 6; "Ensure the Passenger constructor uses the 4 input parameters correctly, sets the numLuggage variable randomly and sets the cabinClass variable randomly   Passenger to String wasn't in this form 'PP NO. TA890789 NAME: J.BEAN NUMLUGGAGE: 3 CLASS: E'"  | Content Cell  |
-| testLuggageSlipReport | 14; 4; "Ensure variable name is luggageSlipIDCounter,static, of type int, and private in the LuggageSlip class  This constructor should include String label as a parameter and  initialise the variables of the class with the parameters parsed in This constructor should initialise the variables of the class with the parameters parsed in and set label to an empty String This method should check if the if owner of this LuggageSlip passportNumber equals to one parsed in. If it matches return true else return false   Ensure variable name is luggageSlipID, a String and private in the LuggageSlip Class. Also it is set to a combination of the flightNo, passenger last name and the luggageSlipIDCounter"   | Content Cell  |
-| testLuggageManifestReport | 20; 12; "This method suppose to taken in a passportNumber and return the excess cost this passenger is required to pay by iterating through the slips collection and checking to see if the passportNumber parsed in equals to the owner's passportNumber of that slip. The method should've then returned label attached to that slip if any, otherwise returned 'No Cost'    This method should've iterated through the slips collection calling the toString method of the LuggageSlip class "  | Content Cell  |
-| testFlightReport | 16; 5; "Ensure this method returns the correct integer based on the char parsed in and is a static method. Eg. if 'F' is parsed it should return 3. This method should also be static.  Ensure Flight's toString method returns the string in this format: BW817 DESTINATION: TOBAGO ORIGIN: TRINIDAD 2017-01-13T17:09:42.411  Check if a passenger.flightNo matches flight.flighNo. If it does return the string which is returened from the call of addLuggage of LuggageSlip class else return Invalid flight This method return the string from the call of manifest.toString() Ensure the constructor creates a new LuggageManifest object and initializes the class variables"  | Content Cell  |
+| testPassengerReport | 16; 6; "Ensure the Passenger constructor uses the 4 input parameters correctly, sets the numLuggage variable randomly and sets the cabinClass variable randomly   Passenger to String wasn't in this form 'PP NO. TA890789 NAME: J.BEAN NUMLUGGAGE: 3 CLASS: E'"  | Infrequent results; fails or passes randomly |
+| testLuggageSlipReport | 14; 4; "Ensure variable name is luggageSlipIDCounter,static, of type int, and private in the LuggageSlip class  This constructor should include String label as a parameter and  initialise the variables of the class with the parameters parsed in This constructor should initialise the variables of the class with the parameters parsed in and set label to an empty String This method should check if the if owner of this LuggageSlip passportNumber equals to one parsed in. If it matches return true else return false   Ensure variable name is luggageSlipID, a String and private in the LuggageSlip Class. Also it is set to a combination of the flightNo, passenger last name and the luggageSlipIDCounter"   | Infrequent results; fails or passes randomly  |
+| testLuggageManifestReport | 20; 12; "This method suppose to taken in a passportNumber and return the excess cost this passenger is required to pay by iterating through the slips collection and checking to see if the passportNumber parsed in equals to the owner's passportNumber of that slip. The method should've then returned label attached to that slip if any, otherwise returned 'No Cost'    This method should've iterated through the slips collection calling the toString method of the LuggageSlip class "  | Infrequent results; fails or passes randomly |
+| testFlightReport | 16; 5; "Ensure this method returns the correct integer based on the char parsed in and is a static method. Eg. if 'F' is parsed it should return 3. This method should also be static.  Ensure Flight's toString method returns the string in this format: BW817 DESTINATION: TOBAGO ORIGIN: TRINIDAD 2017-01-13T17:09:42.411  Check if a passenger.flightNo matches flight.flighNo. If it does return the string which is returened from the call of addLuggage of LuggageSlip class else return Invalid flight This method return the string from the call of manifest.toString() Ensure the constructor creates a new LuggageManifest object and initializes the class variables"  | Infrequent results; fails or passes randomly  |
 
 
 ## testRunAllTests
@@ -172,11 +172,10 @@ Same Passenger as previous
 
 
 ## GetUnzippedPathsTest
-| TestName | Expected Result| Actual Result |
+| TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
-| testTraverseFolder_DirectoryExists | True | Content Cell  |
-| testTraverseFolder_DirectoryDoesNotExist  | True | Content Cell  |
-
+| testTraverseFolder_DirectoryExists | True | True |
+| testTraverseFolder_DirectoryDoesNotExist  | True | True |
 
 
 # Test Suite
