@@ -178,6 +178,26 @@ Same Passenger as previous
 | testTraverseFolder_DirectoryDoesNotExist  | True | True |
 
 
+## testOverallReport
+| TestName | Expected Result | Actual Result |
+| ------------- | ------------- | ------------- |
+| testAddReport | 4 | 4 |
+| testRemoveReport  | 1 | 1 |
+| testGetTotalMark | 71 | ~ |
+| testGetTotalMarkByReport | 16; 14; 20; 16 | ~ |
+| testGetAcquiredMarkByReport | 16; 14; 20; 16 | ~ |
+| testGetAcquiredMark | 71 | ~ |
+| testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | True |
+| testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | ~ |
+
+
+## PDFGeneratorTest
+| TestName | Expected Result | Actual Result |
+| ------------- | ------------- | ------------- |
+| testTraverseFolder_DirectoryExists | True | True |
+| testTraverseFolder_DirectoryDoesNotExist  | True | True |
+
+
 # Test Suite
 
 # Demo Video
