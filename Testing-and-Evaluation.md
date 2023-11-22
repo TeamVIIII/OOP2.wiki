@@ -1,7 +1,7 @@
 # Test Cases
 ## Important Test Cases
 ### Test Case ID: 01
-Test Name:  
+Test Name:    
 Objective:  
 Precondition:  
 Test Data:  
@@ -164,20 +164,6 @@ Same Passenger as previous
 | testLuggageManifestReport | 20; 12; "This method suppose to taken in a passportNumber and return the excess cost this passenger is required to pay by iterating through the slips collection and checking to see if the passportNumber parsed in equals to the owner's passportNumber of that slip. The method should've then returned label attached to that slip if any, otherwise returned 'No Cost'    This method should've iterated through the slips collection calling the toString method of the LuggageSlip class "  | Infrequent results; fails or passes randomly |
 | testFlightReport | 16; 5; "Ensure this method returns the correct integer based on the char parsed in and is a static method. Eg. if 'F' is parsed it should return 3. This method should also be static.  Ensure Flight's toString method returns the string in this format: BW817 DESTINATION: TOBAGO ORIGIN: TRINIDAD 2017-01-13T17:09:42.411  Check if a passenger.flightNo matches flight.flighNo. If it does return the string which is returened from the call of addLuggage of LuggageSlip class else return Invalid flight This method return the string from the call of manifest.toString() Ensure the constructor creates a new LuggageManifest object and initializes the class variables"  | Infrequent results; fails or passes randomly  |
 
-
-## testRunAllTests
-| TestName | Expected Result| Actual Result |
-| ------------- | ------------- | ------------- |
-| testingExecuter  | 4 | 4 |
-
-
-## GetUnzippedPathsTest
-| TestName | Expected Result | Actual Result |
-| ------------- | ------------- | ------------- |
-| testTraverseFolder_DirectoryExists | True | True |
-| testTraverseFolder_DirectoryDoesNotExist  | True | True |
-
-
 ## testOverallReport
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
@@ -190,12 +176,33 @@ Same Passenger as previous
 | testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | True |
 | testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | ~ |
 
-
 ## PDFGeneratorTest
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
 | testPDFGenerator | True | ~ |
 | testFailedPDFGenerator | "PDF file was not created correctly." | ~ |
+
+## UnzipUtilityTest
+| TestName | Expected Result | Actual Result |
+| ------------- | ------------- | ------------- |
+| testUnzip |  path/to/zip/file | ~ |
+
+## GetUnzippedPathsTest
+| TestName | Expected Result | Actual Result |
+| ------------- | ------------- | ------------- |
+| testTraverseFolder_DirectoryExists | True | True |
+| testTraverseFolder_DirectoryDoesNotExist  | True | True |
+
+
+## testRunAllTests
+| TestName | Expected Result| Actual Result |
+| ------------- | ------------- | ------------- |
+| testingExecuter  | 4 | 4 |
+
+
+
+
+
 
 
 # Test Suite
