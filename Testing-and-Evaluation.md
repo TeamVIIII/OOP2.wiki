@@ -46,14 +46,14 @@ numLuggage = 3
 
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testPassportNumber  | Field Name: "passportNumber"; Field Type: String; Access Modifier: private; Static: False   | Content Cell  |
-| testFlightNo | Field Name: "flightNo"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testFirstName | Field Name: "firstName"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testLastName | Field Name: "lastName"; Field Type: String; Access Modifier: private; Static: False | Content Cell  |
-| testNumLuggage | Field Name: "numLuggage"; Field Type: int; Access Modifier: private; Static: False | Content Cell  |
-| testCabinClass | Field Name: "cabinClass"; Field Type: char; Access Modifier: private; Static: False | Content Cell  |
-| testConstructor | -1 < numLuggage < 4; cabinClass = 'F' or 'B' or 'P' or 'E' | Content Cell  |
-| testToStringFormat | "PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  | Content Cell  |
+| testPassportNumber  | Field Name: "passportNumber"; Field Type: String; Access Modifier: private; Static: False   | "passportNumber"; String; private; False  |
+| testFlightNo | Field Name: "flightNo"; Field Type: String; Access Modifier: private; Static: False | "flightNo"; String; private; False  |
+| testFirstName | Field Name: "firstName"; Field Type: String; Access Modifier: private; Static: False | "firstName"; String; private; False  |
+| testLastName | Field Name: "lastName"; Field Type: String; Access Modifier: private; Static: False | "lastName"; String; private; False  |
+| testNumLuggage | Field Name: "numLuggage"; Field Type: int; Access Modifier: private; Static: False | "numLuggage"; int; private; False  |
+| testCabinClass | Field Name: "cabinClass"; Field Type: char; Access Modifier: private; Static: False | "cabinClass"; char; private; False  |
+| testConstructor | -1 < numLuggage < 4; cabinClass = 'F' or 'B' or 'P' or 'E' | 3; 'F'  |
+| testToStringFormat | "PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  | "PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  |
 
 
 ## LuggageSlipTest
@@ -79,13 +79,13 @@ label: "105"
   
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testOwner  | Field Name: "owner"; Field Type: Passenger | Content Cell  |
-| testLuggageSlipIDCounter  | Field Name: "luggageSlipIDCounter"; Field Type: int; Static: True;   | Content Cell  |
-| testLuggageSlipID | Field Name: "luggageSlipID"; Field Type: int;  | Content Cell  |
-| testLabel  | Field Name: "label"; Field Type: String  | Content Cell  |
-| testNoLabelConstructor  | slip1.owner: owner; slip1.label: "" | Content Cell  |
-| testLabelConstructor  | slip2.owner: owner; slip2.label: "105" | Content Cell  |
-| testHasOwner  | slip1.owner: owner  | Content Cell  |
+| testOwner  | Field Name: "owner"; Field Type: Passenger | "owner"; Passenger  |
+| testLuggageSlipIDCounter  | Field Name: "luggageSlipIDCounter"; Field Type: int; Static: True;   | "luggageSlipIDCounter"; int; True  |
+| testLuggageSlipID | Field Name: "luggageSlipID"; Field Type: int;  | "luggageSlipID"; int  |
+| testLabel  | Field Name: "label"; Field Type: String  | "label"; String  |
+| testNoLabelConstructor  | slip1.owner: owner; slip1.label: "" | owner; ""  |
+| testLabelConstructor  | slip2.owner: owner; slip2.label: "105" | owner; "105"  |
+| testHasOwner  | slip1.owner: owner  | owner  |
 
 
 ## LuggageManifestTest
@@ -107,12 +107,12 @@ manifest:
 
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testSlips  | Field Type: ArrayList; Parameterized Type: LuggageSlip   | Content Cell  |
-| testConstructor | slips: Not Null; slips: Empty  | Content Cell  |
-| testAddLuggage | "Pieces Added: (3). Excess Cost: $0"; slips.size: 3 | Content Cell  |
-| testGetExcessLuggageCost | 0.0  | Content Cell  |
-| testGetExcessLuggageCostByPassenger | "No Cost"  | Content Cell  |
-| testToString | "LUGGAGE MANIFEST: 1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F" | Content Cell  |
+| testSlips  | Field Type: ArrayList; Parameterized Type: LuggageSlip   | ArrayList; LuggageSlip |
+| testConstructor | slips: Not Null; slips: Empty  | Not Null; Empty  |
+| testAddLuggage | "Pieces Added: (3). Excess Cost: $0"; slips.size: 3 | "Pieces Added: (3). Excess Cost: $0"; 3  |
+| testGetExcessLuggageCost | 0.0  | 0.0 |
+| testGetExcessLuggageCostByPassenger | "No Cost"  | "No Cost" |
+| testToString | "LUGGAGE MANIFEST:  1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F" | "LUGGAGE MANIFEST: 1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  |
 
 
 
