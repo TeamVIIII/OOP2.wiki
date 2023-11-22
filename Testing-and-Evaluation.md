@@ -107,13 +107,13 @@ manifest:
 
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testSlips  | Field Type: "slips"; Field Type: ArrayList; Parameterized Type: LuggageSlip   | Content Cell  |
-| testConstructor | Content Cell  | Content Cell  |
-| testAddLuggage | Content Cell  | Content Cell  |
-| testGetExcessLuggageCost | Content Cell  | Content Cell  |
-| testGetExcessLuggageCostByPassenger | Content Cell  | Content Cell  |
-| testToString | Content Cell  | Content Cell  |
-| getAllowedLuggage | Content Cell  | Content Cell  |
+| testSlips  | Field Type: ArrayList; Parameterized Type: LuggageSlip   | Content Cell  |
+| testConstructor | slips: Not Null; slips: Empty  | Content Cell  |
+| testAddLuggage | "Pieces Added: (3). Excess Cost: $0"; slips.size: 3 | Content Cell  |
+| testGetExcessLuggageCost | 0.0  | Content Cell  |
+| testGetExcessLuggageCostByPassenger | "No Cost"  | Content Cell  |
+| testToString | "LUGGAGE MANIFEST: 1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F" | Content Cell  |
+
 
 
 ## FlightTest
