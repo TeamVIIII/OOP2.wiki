@@ -34,18 +34,6 @@ Actual Results:  True
 Pass/Fail Criteria: The generated PDF must contain all the terms listed above 
   
 
-### Test Case ID: 03
-Test Name:  
-Objective:  
-Precondition:  
-Test Data:  
-Steps:  
-Expected Results:  
-Actual Results:  
-Pass/Fail Criteria:  
-Notes:  
-
-
 ## PassengerTest
 Test Data:  
 passportNumber = "AB12345"   
