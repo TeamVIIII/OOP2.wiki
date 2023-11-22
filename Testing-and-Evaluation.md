@@ -194,8 +194,8 @@ Same Passenger as previous
 ## PDFGeneratorTest
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
-| testTraverseFolder_DirectoryExists | True | True |
-| testTraverseFolder_DirectoryDoesNotExist  | True | True |
+| testPDFGenerator | True | ~ |
+| testFailedPDFGenerator | "PDF file was not created correctly." | ~ |
 
 
 # Test Suite
