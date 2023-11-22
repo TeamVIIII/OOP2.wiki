@@ -117,23 +117,36 @@ manifest:
 
 
 ## FlightTest
+Test Data:  
+Flight: flight  
+flightNo: "AA123"
+destination: "Tobago"  
+origin: "Grenada"      
+flightDate: 1111-11-11 11:11:11  
+manifest: Empty   (initially)
+
+Same Passenger as previous
+
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testFlightNo  | Content Cell  | Content Cell  |
-| testOrigin | Content Cell  | Content Cell  |
-| testFlightDate | Content Cell  | Content Cell  |
-| testManifest | Content Cell  | Content Cell  |
-| testConstructor | Content Cell  | Content Cell  |
-| testCheckInLuggage | Content Cell  | Content Cell  |
-| testPrintLuggageManifest | Content Cell  | Content Cell  |
-| testgetAllowedLuggage | Content Cell  | Content Cell  |
-| testToString | Content Cell  | Content Cell  |
-| getAllowedLuggage | Content Cell  | Content Cell  |
+| testFlightNo  | Field Type: String; Access Modifier: private; Static: False | String; private; False  |
+| testDestination | Field Type: String; Access Modifier: private; Static: False | String; private; False  |
+| testOrigin | Field Type: String; Access Modifier: private; Static: False | String; private; False  |
+| testFlightDate | Field Type: LocalDateTime; Access Modifier: private; Static: False  | LocalDateTime; private; False  |
+| testManifest | Field Type: LuggageManifest; Access Modifier: private; Static: False  | LuggageManifest; private; False  |
+| testConstructor | "AA123"; "Tobago"; "Grenada"; 1111-11-11 11:11:11; manifest: Not Null  | "AA123"; "Tobago"; "Grenada"; 1111-11-11 11:11:11; manifest: Not Null  |
+| testCheckInLuggage | "Invalid flight"; "Pieces Added: (3). Excess Cost $0" | "Invalid flight"; "Pieces Added: (3). Excess Cost $0" |
+| testPrintLuggageManifest | "LUGGAGE MANIFEST:  1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  | "LUGGAGE MANIFEST:  1 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F 2 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F        3 PP NO. AB12345 NAME: JOHN.DOE NUMLUGGAGE: 3 CLASS: F"  |
+| testgetAllowedLuggage | 3; 2; 1; 0; Static: True  | 3; 2; 1; 0; True |
+| testToString | "AA123 DESTINATION: Tobago ORIGIN: Grenada 1111-11-11 11:11:11"  | "AA123 DESTINATION: Tobago ORIGIN: Grenada 1111-11-11 11:11:11"  |
+
+
+
 
 ## CompilerTest
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testCompiler  | Content Cell  | Content Cell  |
+| testCompiler  | Passenger.class: True; LuggageSlip.class: True; LuggageManifest.class; Flight.class: True; PassengerTest.class: True; LuggageSlipTest.class: True; LuggageManifestTest.class; FlightTest.class: True  | True; True; True; True; True; True; True; True;  |
 
 
 ## CopierTest
