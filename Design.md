@@ -14,7 +14,7 @@ Provides a single entry point for all operations required by the project's essen
 All Classes Listed above descriptions on methods/fields/constructors can be found [here](https://github.com/TeamVIIII/OOP2/tree/main/autograder/src/main/doc/autograder/src/main/java/oop2_project)!
 
 ## Composition
-- Utilized in the OverallReport class where it comprises multiple instances of Report implementations (PassengerReport, LuggageSlipReport, LuggageManifestReport, FlightReport).
+- Utilized in the [OverallReport](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/OverallReport.html) class where it comprises multiple instances of Report implementations ([PassengerReport](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/PassengerReport.html), [LuggageSlipReport](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/LuggageSlipReport.html), [LuggageManifestReport](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/LuggageManifestReport.html), [FlightReport](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/FlightReport.html)).
 
 ### Benefits- 
 
