@@ -168,14 +168,14 @@ Same Passenger as previous
 ## testRunAllTests
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testingExecuter  | Content Cell  | Content Cell  |
+| testingExecuter  | 4 | 4 |
 
 
 ## GetUnzippedPathsTest
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testTraverseFolder_DirectoryExists | Content Cell  | Content Cell  |
-| testTraverseFolder_DirectoryDoesNotExist  | Content Cell  | Content Cell  |
+| testTraverseFolder_DirectoryExists | True | Content Cell  |
+| testTraverseFolder_DirectoryDoesNotExist  | True | Content Cell  |
 
 
 
