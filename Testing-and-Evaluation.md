@@ -172,7 +172,7 @@ Same Passenger as previous
 | testGetTotalMarkByReport | 16; 14; 20; 16 | ~ |
 | testGetAcquiredMarkByReport | 16; 14; 20; 16 | ~ |
 | testGetAcquiredMark | 71 | ~ |
-| testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | True |
+| testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" |
 | testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | ~ |
 
 ## PDFGeneratorTest
