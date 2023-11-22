@@ -11,6 +11,8 @@ The Facade (AutoGradeFacade) abstracts the complexity of processing submissions 
 ### Unified Interface: 
 Provides a single entry point for all operations required by the project's essential features. It hides the complexities of interaction with multiple subsystems and presents a simpler interface for the user to interact with.
 
+All Classes Listed above descriptions on methods/fields/constructors can be found at - autograder/src/main/doc/autograder/src/main/java/oop2_project
+
 ## Composition
 - Utilized in the OverallReport class where it comprises multiple instances of Report implementations (PassengerReport, LuggageSlipReport, LuggageManifestReport, FlightReport).
 
@@ -22,6 +24,8 @@ Allows the OverallReport to aggregate and manage different types of reports unif
 ### Simplified Management: 
 Provides a seamless way to manage and manipulate multiple Report instances, supporting various functionalities like aggregation and retrieval of test results across different types of reports.
 
+All Classes Listed above descriptions on methods/fields/constructors can be found at - autograder/src/main/doc/autograder/src/main/java/oop2_project
+
 ## Template
 - The ReportGeneratorTemplate provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses (PDFGenerator and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
 
@@ -29,6 +33,8 @@ Provides a seamless way to manage and manipulate multiple Report instances, supp
 
 ### Standardized Reporting Structure: 
 The Template pattern (ReportGeneratorTemplate) ensures a consistent structure for generating reports while allowing subclasses to override specific steps. This uniformity helps in creating neatly formatted reports with various sections (createTable, createFailedTable, addRecommendationsTable) as specified by the project requirements.
+
+All Classes Listed above descriptions on methods/fields/constructors can be found at - autograder/src/main/doc/autograder/src/main/java/oop2_project
 # SOLID
 
 **1. Single Responsibility Principle (SRP):**
