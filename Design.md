@@ -1,6 +1,6 @@
 # Design Patterns 
 ## Facade
--The AutoGradeFacade class acts as a facade that provides a simplified interface to a more complex system of classes like UnzipUtility, GetUnzippedPaths, Copier, Compiler, and RunTest. It abstracts the complexity of interacting with these classes behind a single interface for grading 
+-The [AutoGradeFacade](https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/doc/autograder/src/main/java/oop2_project/AutoGradeFacade.html)class acts as a facade that provides a simplified interface to a more complex system of classes like UnzipUtility, GetUnzippedPaths, Copier, Compiler, and RunTest. It abstracts the complexity of interacting with these classes behind a single interface for grading 
 purposes.
 
 ### Benefits- 
