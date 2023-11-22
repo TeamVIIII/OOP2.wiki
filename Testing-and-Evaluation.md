@@ -1,14 +1,19 @@
 # Test Cases
 ## Important Test Cases
 ### Test Case ID: 01
-Test Name:    
-Objective:  
-Precondition:  
-Test Data:  
-Steps:  
-Expected Results:  
-Actual Results:  
-Pass/Fail Criteria:  
+Test Name: UnzipUtilityTest.testUnzip()     
+Objective: Test the unzipping functionality of the `unzip(String)` method from the `UnzipUtility` Class. The `unzip(String)` method returns a file path as a `String` to the unzipped file.  
+Precondition: A path to a valid .zip file must be parsed to the method.    
+Test Data: "path/to/zip/file.zip"  
+Steps: 1. Create a mock of the FileInputStream  
+2. Create a mock of the ZipInputStream  
+3. Mock the behavior of the FileInputStream  
+4. Create the File and file path for file.zip  
+5. Parse "path/to/zip/file.zip" to `unzip(String)` and store the result   
+6. Compare the results of 4. and 5.      
+Expected Results:  "path/to/zip/file"
+Actual Results:  "path/to/zip/file"
+Pass/Fail Criteria:  Fails on any variation between the Strings
 Notes:  
 
 
