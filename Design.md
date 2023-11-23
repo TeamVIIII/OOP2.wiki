@@ -69,5 +69,5 @@ Template for PDF Generation: The PDF generation utilizes Liskov Substitution Pri
 
 # Class Diagram
 
-![WhatsApp Image 2023-11-22 at 9 36 05 PM](https://github.com/TeamVIIII/OOP2/assets/98178575/a5739557-13e2-4a03-a8ff-7a457a373456)
+![bro](https://github.com/TeamVIIII/OOP2/assets/139178692/6bb7a1f5-e3c0-4bda-97ad-5627713e5f99)
 
