@@ -173,18 +173,18 @@ Same Passenger as previous
 | testGetAcquiredMarkByReport | 16; 14; 20; 16 | ~ |
 | testGetAcquiredMark | 71 | ~ |
 | testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" |
-| testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | ~ |
+| testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport |
 
 ## PDFGeneratorTest
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
-| testPDFGenerator | True | ~ |
-| testFailedPDFGenerator | "PDF file was not created correctly." | ~ |
+| testPDFGenerator | True | True |
+| testFailedPDFGenerator | "PDF file was not created correctly." | "PDF file was not created correctly." |
 
 ## UnzipUtilityTest
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
-| testUnzip |  path/to/zip/file | ~ |
+| testUnzip |  path/to/zip/file |  path/to/zip/file |
 
 ## GetUnzippedPathsTest
 | TestName | Expected Result | Actual Result |
