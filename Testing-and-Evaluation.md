@@ -158,22 +158,22 @@ Same Passenger as previous
 ## testReports
 | TestName | Expected Result| Actual Result |
 | ------------- | ------------- | ------------- |
-| testPassengerReport | 16; 6; "Ensure the Passenger constructor uses the 4 input parameters correctly, sets the numLuggage variable randomly and sets the cabinClass variable randomly   Passenger to String wasn't in this form 'PP NO. TA890789 NAME: J.BEAN NUMLUGGAGE: 3 CLASS: E'"  | Infrequent results; fails or passes randomly |
-| testLuggageSlipReport | 14; 4; "Ensure variable name is luggageSlipIDCounter,static, of type int, and private in the LuggageSlip class  This constructor should include String label as a parameter and  initialise the variables of the class with the parameters parsed in This constructor should initialise the variables of the class with the parameters parsed in and set label to an empty String This method should check if the if owner of this LuggageSlip passportNumber equals to one parsed in. If it matches return true else return false   Ensure variable name is luggageSlipID, a String and private in the LuggageSlip Class. Also it is set to a combination of the flightNo, passenger last name and the luggageSlipIDCounter"   | Infrequent results; fails or passes randomly  |
+| testPassengerReport | 16; 6; "Ensure the Passenger constructor uses the 4 input parameters correctly, sets the numLuggage variable randomly and sets the cabinClass variable randomly   Passenger to String wasn't in this form 'PP NO. TA890789 NAME: J.BEAN NUMLUGGAGE: 3 CLASS: E'"  | Inconsistent results; fails or passes randomly |
+| testLuggageSlipReport | 14; 4; "Ensure variable name is luggageSlipIDCounter,static, of type int, and private in the LuggageSlip class  This constructor should include String label as a parameter and  initialise the variables of the class with the parameters parsed in This constructor should initialise the variables of the class with the parameters parsed in and set label to an empty String This method should check if the if owner of this LuggageSlip passportNumber equals to one parsed in. If it matches return true else return false   Ensure variable name is luggageSlipID, a String and private in the LuggageSlip Class. Also it is set to a combination of the flightNo, passenger last name and the luggageSlipIDCounter"   | Inconsistent results; fails or passes randomly  |
 | testLuggageManifestReport | 20; 12; "This method suppose to taken in a passportNumber and return the excess cost this passenger is required to pay by iterating through the slips collection and checking to see if the passportNumber parsed in equals to the owner's passportNumber of that slip. The method should've then returned label attached to that slip if any, otherwise returned 'No Cost'    This method should've iterated through the slips collection calling the toString method of the LuggageSlip class "  | Infrequent results; fails or passes randomly |
-| testFlightReport | 16; 5; "Ensure this method returns the correct integer based on the char parsed in and is a static method. Eg. if 'F' is parsed it should return 3. This method should also be static.  Ensure Flight's toString method returns the string in this format: BW817 DESTINATION: TOBAGO ORIGIN: TRINIDAD 2017-01-13T17:09:42.411  Check if a passenger.flightNo matches flight.flighNo. If it does return the string which is returened from the call of addLuggage of LuggageSlip class else return Invalid flight This method return the string from the call of manifest.toString() Ensure the constructor creates a new LuggageManifest object and initializes the class variables"  | Infrequent results; fails or passes randomly  |
+| testFlightReport | 16; 5; "Ensure this method returns the correct integer based on the char parsed in and is a static method. Eg. if 'F' is parsed it should return 3. This method should also be static.  Ensure Flight's toString method returns the string in this format: BW817 DESTINATION: TOBAGO ORIGIN: TRINIDAD 2017-01-13T17:09:42.411  Check if a passenger.flightNo matches flight.flighNo. If it does return the string which is returened from the call of addLuggage of LuggageSlip class else return Invalid flight This method return the string from the call of manifest.toString() Ensure the constructor creates a new LuggageManifest object and initializes the class variables"  | Inconsistent results; fails or passes randomly  |
 
 ## testOverallReport
 | TestName | Expected Result | Actual Result |
 | ------------- | ------------- | ------------- |
 | testAddReport | 4 | 4 |
 | testRemoveReport  | 1 | 1 |
-| testGetTotalMark | 71 | ~ |
-| testGetTotalMarkByReport | 16; 14; 20; 16 | ~ |
-| testGetAcquiredMarkByReport | 16; 14; 20; 16 | ~ |
-| testGetAcquiredMark | 71 | ~ |
+| testGetTotalMark | 71 | 71 |
+| testGetTotalMarkByReport | 16; 14; 20; 16 | 16; 14; 20; 16 |
+| testGetAcquiredMarkByReport | 16; 14; 20; 16 | Inconsistent results; fails or passes randomly |
+| testGetAcquiredMark | 71 | Inconsistent results; fails or passes randomly |
 | testGetReportName | "Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" | Passenger"; "LuggageSlip"; "LuggageManifest"; "Flight" |
-| testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport |
+| testGetRecommendationByReport | passengerReport; luggageSlipReport; luggageManifestReport; flightReport | Inconsistent results; fails or passes randomly |
 
 ## PDFGeneratorTest
 | TestName | Expected Result | Actual Result |
