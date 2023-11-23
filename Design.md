@@ -27,12 +27,12 @@ Provides a seamless way to manage and manipulate multiple Report instances, supp
 All Classes Listed above descriptions on methods/fields/constructors can be found [here](https://github.com/TeamVIIII/OOP2/tree/main/autograder/src/main/doc/autograder/src/main/java/oop2_project)!
 
 ## Template
-- The ReportGeneratorTemplate provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses (PDFGenerator and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
+- The [https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/java/oop2_project/ReportGeneratorTemplate.java](ReportGeneratorTemplate) provides a template method (generatePDF) with a predefined structure for generating reports. Subclasses ([https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/java/oop2_project/PDFGenerator.java](PDFGenerator) and FailedReportPDFGenerator) implement specific steps of this algorithm but reuse the overall structure defined in the template.
 
 ### Benefits- 
 
 ### Standardized Reporting Structure: 
-The Template pattern (ReportGeneratorTemplate) ensures a consistent structure for generating reports while allowing subclasses to override specific steps. This uniformity helps in creating neatly formatted reports with various sections (createTable, createFailedTable, addRecommendationsTable) as specified by the project requirements.
+The Template pattern ([https://github.com/TeamVIIII/OOP2/blob/main/autograder/src/main/java/oop2_project/ReportGeneratorTemplate.java](ReportGeneratorTemplate)) ensures a consistent structure for generating reports while allowing subclasses to override specific steps. This uniformity helps in creating neatly formatted reports with various sections (createTable, createFailedTable, addRecommendationsTable) as specified by the project requirements.
 
 All Classes Listed above descriptions on methods/fields/constructors can be found [here](https://github.com/TeamVIIII/OOP2/tree/main/autograder/src/main/doc/autograder/src/main/java/oop2_project)!
 # SOLID
